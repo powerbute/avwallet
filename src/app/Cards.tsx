@@ -156,4 +156,6 @@ export default function CardsList({ app }: { app: { supabase: any, userData: any
       </div>
     </div>
   )
+
+  return (<></>)
 }

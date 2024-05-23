@@ -103,6 +103,7 @@ export default function TransactionsCardList({ app }: { app: { supabase: any, us
       )}
     </div>
   )
+  return (<></>)
 }
 
 function Transaction({ app }: { app: { supabase: any, e: any, selectedTransaction: any, setSelectedTransaction: any, setSubPage: any, setPrev: any } }) {
@@ -268,4 +269,6 @@ function Transaction({ app }: { app: { supabase: any, e: any, selectedTransactio
       </div>
     </div>
   )
+
+  return (<></>)
 }
