@@ -76,12 +76,12 @@ export default function CardsList({ app }: { app: { supabase: any, userData: any
     }
   })
 
-  app.supabase
+  /*app.supabase
     .channel('room1')
     .on('postgres_changes', { event: '*', schema: 'public', table: 'cards' }, (payload: any) => {
       getCards();
     })
-    .subscribe()
+    .subscribe()*/
 
   async function getCards() {
     const { data, error } = await app.supabase
@@ -90,7 +90,7 @@ export default function CardsList({ app }: { app: { supabase: any, userData: any
       .contains('access', [app.authData.passid])
       .order('id', { ascending: true })
     setCardsData(data);
-    let cardsArr = 0;
+    /*let cardsArr = 0;
     const { data: cardF, error: cardFErr } = await app.supabase
       .from('cards')
       .select()
@@ -101,7 +101,7 @@ export default function CardsList({ app }: { app: { supabase: any, userData: any
       }
     }
     cardsArr += (Math.floor((app.userData?.coins / 1000)));
-    app.setMyMoney(cardsArr);
+    app.setMyMoney(cardsArr);*/
   }
 
   function numberWithSpaces(x: any) {
