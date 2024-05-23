@@ -168,7 +168,7 @@ export default function SendCard({ app }: { app: { userData: any, setUserData: a
     let response: any = null;
     if (mode == 1) {
       if (comment != null) {
-        response = await fetch("http://194.87.199.33:18000/transactionAdd?from=" + card?.number + "&to=" + cardSelect + "&money=" + money + "&who=" + app.authData?.passid + "&session=" + app.session + "&comment=" + comment).catch((error) => {
+        response = await fetch("https://api.gooseland.cc:18000/transactionAdd?from=" + card?.number + "&to=" + cardSelect + "&money=" + money + "&who=" + app.authData?.passid + "&session=" + app.session + "&comment=" + comment).catch((error) => {
           setNotification("API кошелька недоступно")
           setTimeout(() => {
             setNotification(null)
@@ -177,7 +177,7 @@ export default function SendCard({ app }: { app: { userData: any, setUserData: a
           }, 4000)
         });
       } else {
-        response = await fetch("http://194.87.199.33:18000/transactionAdd?from=" + card?.number + "&to=" + cardSelect + "&money=" + money + "&who=" + app.authData?.passid + "&session=" + app.session).catch((error) => {
+        response = await fetch("https://api.gooseland.cc:18000/transactionAdd?from=" + card?.number + "&to=" + cardSelect + "&money=" + money + "&who=" + app.authData?.passid + "&session=" + app.session).catch((error) => {
           setNotification("API кошелька недоступно")
           setTimeout(() => {
             setNotification(null)
@@ -188,7 +188,7 @@ export default function SendCard({ app }: { app: { userData: any, setUserData: a
       }
     } else if (mode == 2) {
       if (comment != null) {
-        response = await fetch("http://194.87.199.33:18000/transactionAdd?from=" + card?.number + "&to=" + cards?.number + "&money=" + money + "&who=" + app.authData?.passid + "&session=" + app.session + "&comment=" + comment).catch((error) => {
+        response = await fetch("https://api.gooseland.cc:18000/transactionAdd?from=" + card?.number + "&to=" + cards?.number + "&money=" + money + "&who=" + app.authData?.passid + "&session=" + app.session + "&comment=" + comment).catch((error) => {
           setNotification("API кошелька недоступно")
           setTimeout(() => {
             setNotification(null)
@@ -197,7 +197,7 @@ export default function SendCard({ app }: { app: { userData: any, setUserData: a
           return;
         });
       } else {
-        response = await fetch("http://194.87.199.33:18000/transactionAdd?from=" + card?.number + "&to=" + cards?.number + "&money=" + money + "&who=" + app.authData?.passid + "&session=" + app.session).catch((error) => {
+        response = await fetch("https://api.gooseland.cc:18000/transactionAdd?from=" + card?.number + "&to=" + cards?.number + "&money=" + money + "&who=" + app.authData?.passid + "&session=" + app.session).catch((error) => {
           setNotification("API кошелька недоступно")
           setTimeout(() => {
             setNotification(null)
