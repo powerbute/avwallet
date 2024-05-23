@@ -56,6 +56,7 @@ export default function NextImage({
         width={width}
         height={height}
         alt={alt}
+        unoptimized
         onLoadingComplete={() => setStatus('complete')}
         {...rest}
       />
