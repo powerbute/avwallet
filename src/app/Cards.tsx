@@ -137,7 +137,7 @@ export default function CardsList({ app }: { app: { supabase: any, userData: any
               <div>{formatNumber(card?.number)}</div>
             </div>
           </div>
-          <div className="text-lg">{numberWithSpaces(card?.money)}</div>
+          <div className="text-lg">{numberWithSpaces(card?.money?.toFixed(2))}</div>
         </div>
       )}
       <div className="flex justify-between items-center p-2 rounded-md select-none">

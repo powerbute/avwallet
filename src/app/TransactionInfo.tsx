@@ -201,7 +201,7 @@ export default function TransactionInfo({ app }: { app: { userData: any, setUser
                       <div>{formatNumber(app.selectedTransaction.fromCard?.number)}</div>
                     </div>
                   </div>
-                  <div className="text-lg">{numberWithSpaces(app.selectedTransaction.fromCard?.money)}</div>
+                  <div className="text-lg"></div>
                 </div>
               </div>
             }
@@ -221,7 +221,7 @@ export default function TransactionInfo({ app }: { app: { userData: any, setUser
                     <div>{formatNumber(app.selectedTransaction.toCard?.number)}</div>
                   </div>
                 </div>
-                <div className="text-lg">{numberWithSpaces(app.selectedTransaction.toCard?.money)}</div>
+                <div className="text-lg"></div>
               </div>
             </div>
             {who != null &&
