@@ -359,7 +359,7 @@ export default function SendCard({ app }: { app: { userData: any, setUserData: a
                 </div>
               }
             </div>
-            {((cardSelect > 0) && money > 0 && mode == 1) &&
+            {((cardSelect > 0) && money >= 0.001 && mode == 1) &&
               <>
                 {loadingButton ?
                   <div className="bg-green-500 h-[60px] bg-opacity-50 select-none p-4 rounded-2xl flex justify-center font-bold text-lg"><div className="animate-spin"><AiOutlineLoading /></div></div>
@@ -368,7 +368,7 @@ export default function SendCard({ app }: { app: { userData: any, setUserData: a
                 }
               </>
             }
-            {((cards?.id > 0) && money > 0 && mode == 2) &&
+            {((cards?.id > 0) && money >= 0.001 && mode == 2) &&
               <>
                 {loadingButton ?
                   <div className="bg-green-500 h-[60px] bg-opacity-50 select-none p-4 rounded-2xl flex justify-center font-bold text-lg"><div className="animate-spin"><AiOutlineLoading /></div></div>

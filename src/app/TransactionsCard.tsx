@@ -184,7 +184,7 @@ function Transaction({ app }: { app: { supabase: any, e: any, selectedTransactio
         </div>
       </div>
       <div className="flex flex-col justify-between items-end font-semibold">
-        <div className="text-lg flex items-center gap-2">{app.e?.status == 3 && <div className="p-1 rounded-full bg-red-500"><FaExclamation size={12} /></div>}-{app.e?.money}</div>
+        <div className="text-lg flex items-center gap-2">{app.e?.status == 3 && <div className="p-1 rounded-full bg-red-500"><FaExclamation size={12} /></div>}-{app.e?.money.toFixed(2)}</div>
         <div className="text-dark3">Отправлено</div>
       </div>
     </div>
@@ -205,7 +205,7 @@ function Transaction({ app }: { app: { supabase: any, e: any, selectedTransactio
         </div>
       </div>
       <div className="flex flex-col justify-between items-end font-semibold">
-        <div className="text-lg text-green-500 flex items-center gap-2">{app.e?.status == 3 && <div className="p-1 rounded-full bg-red-500"><FaExclamation size={12} /></div>}+{app.e?.money}</div>
+        <div className="text-lg text-green-500 flex items-center gap-2">{app.e?.status == 3 && <div className="p-1 rounded-full bg-red-500"><FaExclamation size={12} /></div>}+{app.e?.money.toFixed(2)}</div>
         <div className="text-green-500">Получено</div>
       </div>
     </div>
@@ -224,7 +224,7 @@ function Transaction({ app }: { app: { supabase: any, e: any, selectedTransactio
         </div>
       </div>
       <div className="flex flex-col justify-between items-end font-semibold">
-        <div className="text-lg flex items-center gap-2">{app.e?.status == 3 && <div className="p-1 rounded-full bg-red-500"><FaExclamation size={12} /></div>}-{app.e?.money}</div>
+        <div className="text-lg flex items-center gap-2">{app.e?.status == 3 && <div className="p-1 rounded-full bg-red-500"><FaExclamation size={12} /></div>}-{app.e?.money.toFixed(2)}</div>
         <div className="text-dark3">Отправлено</div>
       </div>
     </div>
@@ -243,7 +243,7 @@ function Transaction({ app }: { app: { supabase: any, e: any, selectedTransactio
         </div>
       </div>
       <div className="flex flex-col justify-between items-end font-semibold">
-        <div className="text-lg text-green-500 flex items-center gap-2">{app.e?.status == 3 && <div className="p-1 rounded-full bg-red-500"><FaExclamation size={12} /></div>}+{app.e?.money}</div>
+        <div className="text-lg text-green-500 flex items-center gap-2">{app.e?.status == 3 && <div className="p-1 rounded-full bg-red-500"><FaExclamation size={12} /></div>}+{app.e?.money.toFixed(2)}</div>
         <div className="text-green-500">Получено</div>
       </div>
     </div>
@@ -264,7 +264,7 @@ function Transaction({ app }: { app: { supabase: any, e: any, selectedTransactio
         </div>
       </div>
       <div className="flex flex-col justify-between items-end font-semibold">
-        <div className="text-lg flex items-center gap-2">{app.e?.status == 3 && <div className="p-1 rounded-full bg-red-500"><FaExclamation size={12} /></div>}{app.e?.money}</div>
+        <div className="text-lg flex items-center gap-2">{app.e?.status == 3 && <div className="p-1 rounded-full bg-red-500"><FaExclamation size={12} /></div>}{app.e?.money.toFixed(2)}</div>
         <div className="">Обмен</div>
       </div>
     </div>

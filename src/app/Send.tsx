@@ -373,7 +373,7 @@ export default function Send({ app }: { app: { userData: any, setUserData: any, 
                 </div>
               }
             </div>
-            {((cardSelect > 0) && money > 0 && mode == 1) &&
+            {((cardSelect > 0) && money >= 0.001 && mode == 1) &&
               <>
                 {loadingButton ?
                   <div className="bg-green-500 bg-opacity-50 h-[60px] select-none p-4 rounded-2xl flex justify-center font-bold text-lg"><div className="animate-spin"><AiOutlineLoading /></div></div>
@@ -382,7 +382,7 @@ export default function Send({ app }: { app: { userData: any, setUserData: any, 
                 }
               </>
             }
-            {((cards?.id > 0) && money > 0 && mode == 2) &&
+            {((cards?.id > 0) && money >= 0.001 && mode == 2) &&
               <>
                 {loadingButton ?
                   <div className="bg-green-500 bg-opacity-50 h-[60px] select-none p-4 rounded-2xl flex justify-center font-bold text-lg"><div className="animate-spin"><AiOutlineLoading /></div></div>
